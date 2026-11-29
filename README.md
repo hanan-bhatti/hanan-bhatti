@@ -399,7 +399,7 @@ current_projects = {
 <div align="center">
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#28](https://github.com/hanan-bhatti/cobalt/issues/28) in [hanan-bhatti/cobalt](https://github.com/hanan-bhatti/cobalt)
+1. 💪 Opened PR [#1](https://github.com/hanan-bhatti/hanan-bhatti/pull/1) in [hanan-bhatti/hanan-bhatti](https://github.com/hanan-bhatti/hanan-bhatti)
 <!--END_SECTION:activity-->
 1. ❌ Closed PR [#1](undefined) in [bitcorrupt/Blood-Bank-Management-System](https://github.com/bitcorrupt/Blood-Bank-Management-System)
 <!-- END_SECTION:activity -->
