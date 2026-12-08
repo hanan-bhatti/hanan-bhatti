@@ -399,7 +399,7 @@ current_projects = {
 <div align="center">
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#33](https://github.com/hanan-bhatti/cobalt/pull/33) in [hanan-bhatti/cobalt](https://github.com/hanan-bhatti/cobalt)
+1. 🗣 Commented on [#34](https://github.com/hanan-bhatti/cobalt/issues/34#issuecomment-7507721535) in [hanan-bhatti/cobalt](https://github.com/hanan-bhatti/cobalt)
 <!--END_SECTION:activity-->
 1. ❌ Closed PR [#1](undefined) in [bitcorrupt/Blood-Bank-Management-System](https://github.com/bitcorrupt/Blood-Bank-Management-System)
 <!-- END_SECTION:activity -->
