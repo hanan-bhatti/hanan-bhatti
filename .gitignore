@@ -1,0 +1,7 @@
+# Local agent/skills files (keep out of git)
+.agents/
+skills-lock.json
+
+# Keep unused banner drafts local; track only the active banner
+Assets/*
+!Assets/Sleepy goblin and runaway toggle-2.png
